@@ -1,16 +1,30 @@
-## Hi there 👋
+# Bülent Tan · AI Product Builder
 
-<!--
-**icerikyoneticisi/icerikyoneticisi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build Android apps, web platforms and games at [İçerik Yöneticisi](https://icerikyoneticisi.com). I work independently, from the first prototype to release and support.
 
-Here are some ideas to get you started:
+**Open to roles and freelance projects** · [Connect on LinkedIn](https://www.linkedin.com/in/icerik-yoneticisi/)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Try my work
+
+| Project | What I built | Try it |
+| --- | --- | --- |
+| 🎯 **HİÇBİRİ** | A browser-based quiz game. An Android version is in development. | [Play online](https://hicbiri.com.tr/) |
+| 📱 **Refakatçi** | A simple way to let loved ones know you’re OK. My first Android release. | [Google Play](https://play.google.com/store/apps/details?id=com.icerikyoneticisi.iam_ok) |
+| ✨ **My AI Astrolog** | An astrology app that calculates charts on the device and uses AI to interpret them. | [Google Play](https://play.google.com/store/apps/details?id=com.icerikyoneticisi.myaiastrolog) |
+
+## Games in testing
+
+- **VoxxenArena 3D** · A competitive 3D block puzzle game with local network and online play. Currently in internal testing.
+- **JET 82** · A retro arcade flying game. I built the first playable version in about a day and am refining the gameplay through playtesting.
+
+## How I work
+
+I started with PC hardware in 1997. At Kiler Holding, I led a 10-person IT team and built a Delphi tool that controlled which applications could run on store computers.
+
+Today I break a product idea into small, testable tasks. I use **Claude Code** and **Codex** to research options, implement features and review each other’s changes. I integrate the work, test the product myself and decide what ships.
+
+**Tools and platforms** · Next.js · Supabase · Godot · WordPress · Delphi · Windows · DNS and hosting
+
+## Managed services
+
+Through **Sosyal Medya Stüdyosu**, I help businesses plan, produce and schedule content across social media, YouTube and WhatsApp Business.
