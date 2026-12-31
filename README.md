@@ -2,7 +2,7 @@
 
 I build Android apps, web platforms and games at [İçerik Yöneticisi](https://icerikyoneticisi.com). I work independently, from the first prototype to release and support.
 
-**Open to roles and freelance projects** · [Connect on LinkedIn](https://www.linkedin.com/in/icerik-yoneticisi/)
+**Open to client projects** · [LinkedIn](https://www.linkedin.com/in/icerikyoneticisiofficial/) · [Instagram](https://www.instagram.com/icerikyoneticisiofficial/) · [YouTube](https://www.youtube.com/@icerikyoneticisiofficial) · [TikTok](https://www.tiktok.com/@icerikyoneticisiofficial) · [Facebook](https://www.facebook.com/icerikyoneticisiofficial) · [WhatsApp](https://wa.me/905417971993)
 
 ## Try my work
 
@@ -10,7 +10,6 @@ I build Android apps, web platforms and games at [İçerik Yöneticisi](https://
 | --- | --- | --- |
 | 🎯 **HİÇBİRİ** | A browser-based quiz game. An Android version is in development. | [Play online](https://hicbiri.com.tr/) |
 | 📱 **Refakatçi** | A simple way to let loved ones know you’re OK. My first Android release. | [Google Play](https://play.google.com/store/apps/details?id=com.icerikyoneticisi.iam_ok) |
-| ✨ **My AI Astrolog** | An astrology app that calculates charts on the device and uses AI to interpret them. | [Google Play](https://play.google.com/store/apps/details?id=com.icerikyoneticisi.myaiastrolog) |
 
 ## Games in testing
 
@@ -21,7 +20,7 @@ I build Android apps, web platforms and games at [İçerik Yöneticisi](https://
 
 I started with PC hardware in 1997. At Kiler Holding, I led a 10-person IT team and built a Delphi tool that controlled which applications could run on store computers.
 
-Today I break a product idea into small, testable tasks. I use **Claude Code** and **Codex** to research options, implement features and review each other’s changes. I integrate the work, test the product myself and decide what ships.
+Today I break a product idea into small, testable tasks. I use AI tools to research options, implement features and review changes. I integrate the work, test the product myself and decide what ships.
 
 **Tools and platforms** · Next.js · Supabase · Godot · WordPress · Delphi · Windows · DNS and hosting
 
